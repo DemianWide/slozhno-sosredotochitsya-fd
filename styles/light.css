@@ -1,12 +1,33 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  --background-image: url(../images/cover-image-light.png);
+  --background-color: #FFF1F7;
+  --text-color: #353430;
+  --text-color-main-title: #FFC2E6;
+  --color-block: #FF8DCB;
+  --text-color-accent: #353430;
+  --text-color-shadow: #FF8DCB;
+  --text-color-block: #353430;
+  --color-angle: #353430;
+}
+
+:root.theme-light .decorative-rec {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background-image: url(../images/cover-image-light.png);
+    --background-color: #FFF1F7;
+    --text-color: #353430;
+    --text-color-accent: #353430;
+    --text-color-main-title: #FFC2E6;
+    --text-color-shadow: #FF8DCB;
+    --text-color-block: #353430;
+    --color-block: #FF8DCB;
+    --color-angle: #353430;
+  }
+
+  .decorative-rec {
+    display: none;
+  }
 }
